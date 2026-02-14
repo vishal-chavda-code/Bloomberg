@@ -1,0 +1,4 @@
+--index-url https://blpapi.bloomberg.com/repository/releases/python/simple/
+--extra-index-url https://pypi.org/simple/
+
+blpapi==3.25.12.1
